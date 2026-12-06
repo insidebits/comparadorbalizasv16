@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:59:30.128018+00:00",
+  "updated": "2026-12-06T14:59:03.779682+00:00",
   "source": "Amazon.es scraping",
   "products": {
     "pf-led-one": {
@@ -12,19 +12,19 @@
       "precio": 9.99,
       "precioTachado": null,
       "rating": 4.5,
-      "reviews": 4561
+      "reviews": 4573
     },
     "osram-ledguardian": {
       "precio": 10.31,
       "precioTachado": null,
       "rating": 4.5,
-      "reviews": 2141
+      "reviews": 2144
     },
     "extrastar": {
-      "precio": 8.59,
+      "precio": 11.11,
       "precioTachado": null,
       "rating": 4.5,
-      "reviews": 2238
+      "reviews": 2244
     },
     "hv16-1": {
       "precio": 11.11,
@@ -36,7 +36,7 @@
       "precio": 13.7,
       "precioTachado": null,
       "rating": 4.4,
-      "reviews": 1637
+      "reviews": 1640
     }
   }
 }
