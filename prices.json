@@ -1,42 +1,42 @@
 {
-  "updated": "2026-12-08T17:30:50.961057+00:00",
+  "updated": "2026-12-09T19:48:18.318182+00:00",
   "source": "Amazon.es scraping",
   "products": {
     "pf-led-one": {
       "precio": 16.94,
       "precioTachado": null,
       "rating": 4.4,
-      "reviews": 1675
+      "reviews": 1681
     },
     "iot-v4": {
-      "precio": 9.99,
+      "precio": 12.4,
       "precioTachado": null,
       "rating": 4.5,
-      "reviews": 4586
+      "reviews": 4594
     },
     "osram-ledguardian": {
       "precio": 10.31,
       "precioTachado": null,
       "rating": 4.5,
-      "reviews": 2150
+      "reviews": 2152
     },
     "extrastar": {
       "precio": 10.41,
       "precioTachado": null,
       "rating": 4.5,
-      "reviews": 2254
+      "reviews": 2260
     },
     "hv16-1": {
       "precio": 11.11,
       "precioTachado": null,
       "rating": 4.6,
-      "reviews": 414
+      "reviews": 415
     },
     "safety-light-pro": {
       "precio": 9.92,
       "precioTachado": 13.92,
       "rating": 4.4,
-      "reviews": 1648
+      "reviews": 1653
     }
   }
 }
