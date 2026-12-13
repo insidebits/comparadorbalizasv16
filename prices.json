@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:23:52.672564+00:00",
+  "updated": "2026-12-13T20:43:42.821513+00:00",
   "source": "Amazon.es scraping",
   "products": {
     "pf-led-one": {
@@ -18,13 +18,13 @@
       "precio": 10.39,
       "precioTachado": null,
       "rating": 4.5,
-      "reviews": 2167
+      "reviews": 2169
     },
     "extrastar": {
       "precio": 8.59,
       "precioTachado": null,
       "rating": 4.5,
-      "reviews": 2278
+      "reviews": 2284
     },
     "hv16-1": {
       "precio": 11.11,
@@ -34,9 +34,9 @@
     },
     "safety-light-pro": {
       "precio": 9.92,
-      "precioTachado": 13.92,
+      "precioTachado": null,
       "rating": 4.4,
-      "reviews": 1668
+      "reviews": 1672
     }
   }
 }
