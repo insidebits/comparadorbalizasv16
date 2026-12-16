@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-15T00:05:06.513030+00:00",
+  "updated": "2026-12-16T01:47:46.127251+00:00",
   "source": "Amazon.es scraping",
   "products": {
     "pf-led-one": {
       "precio": 9.92,
       "precioTachado": null,
       "rating": 4.4,
-      "reviews": 1693
+      "reviews": 1695
     },
     "iot-v4": {
-      "precio": 12.4,
-      "precioTachado": null,
+      "precio": 9.99,
+      "precioTachado": 29.5,
       "rating": 4.5,
-      "reviews": 4637
+      "reviews": 4648
     },
     "osram-ledguardian": {
       "precio": 9.69,
       "precioTachado": null,
       "rating": 4.5,
-      "reviews": 2172
+      "reviews": 2174
     },
     "extrastar": {
-      "precio": 10.48,
-      "precioTachado": null,
+      "precio": 11.4,
+      "precioTachado": 11.98,
       "rating": 4.5,
-      "reviews": 2286
+      "reviews": 2292
     },
     "hv16-1": {
       "precio": 12.4,
@@ -36,7 +36,7 @@
       "precio": 9.92,
       "precioTachado": null,
       "rating": 4.4,
-      "reviews": 1676
+      "reviews": 1665
     }
   }
 }
