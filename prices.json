@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:47:46.127251+00:00",
+  "updated": "2026-12-16T16:33:40.651313+00:00",
   "source": "Amazon.es scraping",
   "products": {
     "pf-led-one": {
@@ -9,8 +9,8 @@
       "reviews": 1695
     },
     "iot-v4": {
-      "precio": 9.99,
-      "precioTachado": 29.5,
+      "precio": 11.4,
+      "precioTachado": null,
       "rating": 4.5,
       "reviews": 4648
     },
@@ -21,8 +21,8 @@
       "reviews": 2174
     },
     "extrastar": {
-      "precio": 11.4,
-      "precioTachado": 11.98,
+      "precio": 10.48,
+      "precioTachado": null,
       "rating": 4.5,
       "reviews": 2292
     },
