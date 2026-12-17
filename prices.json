@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T16:33:40.651313+00:00",
+  "updated": "2026-12-17T12:11:36.903608+00:00",
   "source": "Amazon.es scraping",
   "products": {
     "pf-led-one": {
-      "precio": 9.92,
+      "precio": 13.7,
       "precioTachado": null,
       "rating": 4.4,
       "reviews": 1695
@@ -33,7 +33,7 @@
       "reviews": 418
     },
     "safety-light-pro": {
-      "precio": 9.92,
+      "precio": 13.7,
       "precioTachado": null,
       "rating": 4.4,
       "reviews": 1665
