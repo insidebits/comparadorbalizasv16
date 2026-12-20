@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:19:07.608738+00:00",
+  "updated": "2026-12-20T11:27:53.759938+00:00",
   "source": "Amazon.es scraping",
   "products": {
     "pf-led-one": {
@@ -21,7 +21,7 @@
       "reviews": 2174
     },
     "extrastar": {
-      "precio": 10.48,
+      "precio": 8.98,
       "precioTachado": null,
       "rating": 4.5,
       "reviews": 2292
