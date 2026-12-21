@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:27:53.759938+00:00",
+  "updated": "2026-12-21T13:56:37.077070+00:00",
   "source": "Amazon.es scraping",
   "products": {
     "pf-led-one": {
@@ -9,7 +9,7 @@
       "reviews": 1695
     },
     "iot-v4": {
-      "precio": 11.4,
+      "precio": 8.98,
       "precioTachado": null,
       "rating": 4.5,
       "reviews": 4648
