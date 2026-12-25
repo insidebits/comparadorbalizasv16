@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:57:10.511239+00:00",
+  "updated": "2026-12-25T12:55:12.336654+00:00",
   "source": "Amazon.es scraping",
   "products": {
     "pf-led-one": {
@@ -21,13 +21,13 @@
       "reviews": 2174
     },
     "extrastar": {
-      "precio": 9.66,
+      "precio": 8.98,
       "precioTachado": null,
       "rating": 4.5,
       "reviews": 2292
     },
     "hv16-1": {
-      "precio": 9.99,
+      "precio": 9.56,
       "precioTachado": null,
       "rating": 4.6,
       "reviews": 418
