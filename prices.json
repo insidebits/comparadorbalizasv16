@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:55:12.336654+00:00",
+  "updated": "2026-12-26T12:14:11.893204+00:00",
   "source": "Amazon.es scraping",
   "products": {
     "pf-led-one": {
@@ -17,11 +17,11 @@
     "osram-ledguardian": {
       "precio": 9.69,
       "precioTachado": null,
-      "rating": 4.5,
+      "rating": 4.4,
       "reviews": 2174
     },
     "extrastar": {
-      "precio": 8.98,
+      "precio": 9.56,
       "precioTachado": null,
       "rating": 4.5,
       "reviews": 2292
