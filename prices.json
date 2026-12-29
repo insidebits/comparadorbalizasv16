@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T15:17:40.787098+00:00",
+  "updated": "2026-12-29T14:21:06.439731+00:00",
   "source": "Amazon.es scraping",
   "products": {
     "pf-led-one": {
@@ -17,7 +17,7 @@
     "osram-ledguardian": {
       "precio": 9.69,
       "precioTachado": null,
-      "rating": 4.5,
+      "rating": 4.4,
       "reviews": 2174
     },
     "extrastar": {
@@ -33,7 +33,7 @@
       "reviews": 418
     },
     "safety-light-pro": {
-      "precio": 12.83,
+      "precio": 12.99,
       "precioTachado": null,
       "rating": 4.4,
       "reviews": 1665
